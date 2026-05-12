@@ -1,0 +1,6 @@
+padroesestruturais\facade\AnaliseCredito.class
+padroesestruturais\facade\SubsistemaEmprestimo.class
+padroesestruturais\facade\Antifraude.class
+padroesestruturais\facade\Cliente.class
+padroesestruturais\facade\CadastroCentral.class
+padroesestruturais\facade\EmprestimoFacade.class
